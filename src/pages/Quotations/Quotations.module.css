@@ -1,0 +1,34 @@
+.container { animation: fadeIn var(--transition-normal) ease-out; }
+.header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 24px; }
+.headerContent h1 { font-size: 1.5rem; color: var(--color-text-primary); margin-bottom: 4px; }
+.headerContent p { color: var(--color-text-secondary); font-size: 0.875rem; }
+.toolbar { display: flex; gap: 12px; margin-bottom: 24px; }
+.searchBox { flex: 1; max-width: 400px; display: flex; align-items: center; gap: 12px; padding: 0 16px; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); color: var(--color-text-secondary); }
+.searchBox input { flex: 1; height: 44px; border: none; background: transparent; font-size: 0.875rem; color: var(--color-text-primary); }
+.searchBox input:focus { outline: none; }
+.select { padding: 10px 36px 10px 14px; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); font-size: 0.875rem; color: var(--color-text-primary); cursor: pointer; appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2364748B' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 10px center; }
+.select:focus { outline: none; border-color: var(--color-secondary); }
+.tableWrapper { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); overflow: hidden; }
+.table { width: 100%; border-collapse: collapse; }
+.table th { text-align: left; padding: 14px 20px; background: var(--color-bg); font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; color: var(--color-text-secondary); border-bottom: 1px solid var(--color-border); }
+.table td { padding: 16px 20px; border-bottom: 1px solid var(--color-border-light); vertical-align: middle; }
+.table tbody tr { animation: slideUp var(--transition-normal) ease-out backwards; transition: background var(--transition-fast); }
+.table tbody tr:hover { background: var(--color-bg); }
+.table tbody tr:last-child td { border-bottom: none; }
+.rfqLink { color: var(--color-text-primary); font-weight: 500; text-decoration: none; }
+.rfqLink:hover { color: var(--color-secondary); }
+.vendorCell { display: flex; align-items: center; gap: 12px; }
+.vendorAvatar { width: 36px; height: 36px; background: linear-gradient(135deg, var(--color-secondary), #2563EB); border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; color: white; font-size: 0.75rem; font-weight: 600; }
+.vendorCell span { font-weight: 500; color: var(--color-text-primary); }
+.amount { font-weight: 600; color: var(--color-text-primary); font-family: var(--font-mono); }
+.date { font-size: 0.875rem; color: var(--color-text-secondary); }
+.statusBadge { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: var(--radius-sm); font-size: 0.75rem; font-weight: 500; text-transform: capitalize; }
+.statusBadge.submitted { background: rgba(59, 130, 246, 0.1); color: var(--color-secondary); }
+.statusBadge.under_review { background: rgba(245, 158, 11, 0.1); color: var(--color-accent); }
+.statusBadge.accepted { background: rgba(16, 185, 129, 0.1); color: var(--color-success); }
+.statusBadge.rejected { background: rgba(239, 68, 68, 0.1); color: var(--color-warning); }
+.viewBtn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; background: var(--color-bg); border: 1px solid var(--color-border); border-radius: var(--radius-md); font-size: 0.8125rem; font-weight: 500; color: var(--color-text-secondary); text-decoration: none; transition: all var(--transition-fast); }
+.viewBtn:hover { border-color: var(--color-secondary); color: var(--color-secondary); }
+.emptyState { text-align: center; padding: 60px 20px; color: var(--color-text-secondary); }
+.emptyState p { margin-top: 12px; }
+@media (max-width: 768px) { .toolbar { flex-direction: column; } .searchBox { max-width: none; } .table { font-size: 0.8125rem; } .table th, .table td { padding: 12px 14px; } }

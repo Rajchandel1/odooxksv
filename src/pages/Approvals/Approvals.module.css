@@ -1,0 +1,61 @@
+.container { animation: fadeIn var(--transition-normal) ease-out; }
+.header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 24px; }
+.headerContent h1 { font-size: 1.5rem; color: var(--color-text-primary); margin-bottom: 4px; }
+.headerContent p { color: var(--color-text-secondary); font-size: 0.875rem; }
+.pendingCount { padding: 8px 16px; background: rgba(245, 158, 11, 0.1); color: var(--color-accent); border-radius: var(--radius-md); font-weight: 600; font-size: 0.875rem; }
+.emptyState { text-align: center; padding: 80px 40px; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); color: var(--color-success); }
+.emptyState h3 { margin-top: 20px; font-size: 1.25rem; color: var(--color-text-primary); }
+.emptyState p { margin-top: 8px; color: var(--color-text-secondary); }
+.approvalsList { display: flex; flex-direction: column; gap: 20px; }
+.approvalCard { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); overflow: hidden; animation: slideUp var(--transition-normal) ease-out backwards; transition: box-shadow var(--transition-fast); }
+.approvalCard:hover { box-shadow: var(--shadow-md); }
+.cardHeader { display: flex; justify-content: space-between; align-items: center; padding: 20px 24px; background: var(--color-bg); border-bottom: 1px solid var(--color-border-light); }
+.rfqInfo { display: flex; flex-direction: column; gap: 4px; }
+.rfqTitle { font-size: 1rem; font-weight: 600; color: var(--color-text-primary); }
+.rfqCategory { font-size: 0.8125rem; color: var(--color-text-secondary); }
+.statusBadge { display: flex; align-items: center; gap: 6px; padding: 6px 12px; background: rgba(245, 158, 11, 0.1); color: var(--color-accent); border-radius: var(--radius-sm); font-size: 0.75rem; font-weight: 500; }
+.cardBody { padding: 24px; display: flex; flex-direction: column; gap: 20px; }
+.vendorSection { display: flex; align-items: center; gap: 16px; }
+.vendorAvatar { width: 56px; height: 56px; background: linear-gradient(135deg, var(--color-secondary), #2563EB); border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.125rem; font-weight: 700; }
+.vendorDetails { display: flex; flex-direction: column; gap: 2px; }
+.vendorName { font-size: 1rem; font-weight: 600; color: var(--color-text-primary); }
+.vendorCategory { font-size: 0.8125rem; color: var(--color-text-secondary); }
+.amountSection { padding: 20px; background: var(--color-bg); border-radius: var(--radius-md); text-align: center; }
+.amountLabel { display: block; font-size: 0.75rem; font-weight: 500; color: var(--color-text-secondary); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px; }
+.amountValue { display: block; font-size: 1.75rem; font-weight: 700; color: var(--color-text-primary); }
+.deliveryDate { display: block; font-size: 0.8125rem; color: var(--color-text-secondary); margin-top: 8px; }
+.itemsSection { }
+.itemsLabel { display: block; font-size: 0.75rem; font-weight: 500; color: var(--color-text-secondary); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 12px; }
+.itemsList { display: flex; flex-direction: column; gap: 8px; }
+.itemRow { display: flex; justify-content: space-between; padding: 10px 14px; background: var(--color-bg); border-radius: var(--radius-sm); font-size: 0.875rem; }
+.itemRow span:first-child { color: var(--color-text-primary); font-weight: 500; }
+.itemRow span:nth-child(2) { color: var(--color-text-secondary); }
+.itemRow span:last-child { color: var(--color-text-primary); font-family: var(--font-mono); }
+.moreItems { font-size: 0.8125rem; color: var(--color-text-secondary); font-style: italic; padding: 8px 14px; }
+.notesSection { display: flex; align-items: flex-start; gap: 10px; padding: 14px; background: var(--color-bg); border-radius: var(--radius-md); font-size: 0.875rem; color: var(--color-text-secondary); }
+.notesSection svg { flex-shrink: 0; margin-top: 2px; }
+.cardActions { display: flex; gap: 12px; padding: 16px 24px; border-top: 1px solid var(--color-border-light); background: var(--color-bg); }
+.rejectBtn, .approveBtn { flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 20px; border-radius: var(--radius-md); font-size: 0.9375rem; font-weight: 500; cursor: pointer; transition: all var(--transition-fast); border: none; }
+.rejectBtn { background: transparent; border: 1px solid var(--color-border); color: var(--color-text-secondary); }
+.rejectBtn:hover { border-color: var(--color-warning); color: var(--color-warning); background: rgba(239, 68, 68, 0.05); }
+.approveBtn { background: var(--color-success); color: white; }
+.approveBtn:hover { background: #059669; }
+.modalOverlay { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0, 0, 0, 0.5); display: flex; align-items: center; justify-content: center; z-index: 1000; animation: fadeIn var(--transition-fast) ease-out; }
+.modal { width: 100%; max-width: 480px; background: var(--color-surface); border-radius: var(--radius-xl); overflow: hidden; animation: scaleIn 200ms ease-out; }
+.modalHeader { display: flex; justify-content: space-between; align-items: center; padding: 20px 24px; border-bottom: 1px solid var(--color-border); }
+.modalHeader h2 { font-size: 1.125rem; color: var(--color-text-primary); }
+.modalHeader button { width: 32px; height: 32px; background: transparent; border: none; border-radius: var(--radius-sm); color: var(--color-text-secondary); cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.modalBody { padding: 24px; }
+.modalBody p { color: var(--color-text-secondary); margin-bottom: 20px; }
+.formGroup { display: flex; flex-direction: column; gap: 6px; }
+.formGroup label { font-size: 0.875rem; font-weight: 500; color: var(--color-text-primary); }
+.formGroup textarea { padding: 12px 14px; border: 1px solid var(--color-border); border-radius: var(--radius-md); font-size: 0.9375rem; color: var(--color-text-primary); resize: none; font-family: inherit; }
+.formGroup textarea:focus { outline: none; border-color: var(--color-secondary); }
+.modalActions { display: flex; justify-content: flex-end; gap: 12px; padding: 16px 24px; border-top: 1px solid var(--color-border); }
+.cancelBtn { padding: 10px 20px; background: transparent; border: 1px solid var(--color-border); border-radius: var(--radius-md); font-size: 0.875rem; font-weight: 500; color: var(--color-text-secondary); cursor: pointer; }
+.confirmBtn, .rejectConfirmBtn { padding: 10px 20px; border: none; border-radius: var(--radius-md); font-size: 0.875rem; font-weight: 500; color: white; cursor: pointer; }
+.confirmBtn { background: var(--color-success); }
+.confirmBtn:hover { background: #059669; }
+.rejectConfirmBtn { background: var(--color-warning); }
+.rejectConfirmBtn:hover { background: #DC2626; }
+@media (max-width: 768px) { .cardHeader { flex-direction: column; gap: 12px; align-items: flex-start; } .cardActions { flex-direction: column; } }
